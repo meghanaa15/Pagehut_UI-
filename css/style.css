@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Open Sans", sans-serif;
+}
+
+a{
+    text-decoration: none;
+    color:inherit;
+}
+
+.main{
+    color: white;
+    padding-left: 20px;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: black;
+}
+
+.navbar-links{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    color: white;
+    padding: 20px;
+}
+
+.book{
+    background-color: black;
+    color:black;
+    border-radius:5px;
+}
+
+.book-links{
+    background-color: black;
+    border: 2px solid grey;
+    color: white;
+}
+
+.log{
+    background-color: black;
+    color: white;
+    border-radius: 2px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding: 2px;
+    display: inline-block;
+}
+
+.layout{
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 40px;
+    justify-content: space-between;
+    background-color: black;
+
+}
+
+.main-header{
+    background-color: black;
+    color: white;
+    padding-top: 85px;
+    padding-bottom: 30px;
+    padding: 40px;
+    padding-left: 85px;
+    padding-right: 35px;
+    font-size: 35px;
+    text-align:justify;
+    justify-content: center;
+}
+
+.effect{
+    color: rgb(238, 44, 135);
+    padding-bottom: 120px;
+}
+
+.sub-one{
+    padding-top: 80px;
+    padding-bottom: 35px;
+    font-size: 20px;
+    padding-left: 85px;
+    text-align: justify;
+}
+
+.picture{
+    background-color: black;
+    padding-top: 20px;
+
+}
+
+.hero{
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 25px;
+    padding-left: 160px;
+}
+
+
+.box{
+    padding: 20px;
+    padding-bottom: 220px;
+    padding-left: 350px;
+    background-color:black;
+}
+
+.name-box{
+    background-color:black;
+    color: white;
+    border: 2px solid gray;
+    border-radius: 2px;
+    padding: 5px;
+    padding-right: 220px;
+}
+
